@@ -1,0 +1,13 @@
+.venv/
+build/
+dist/
+installer-output/
+test-artifacts/
+models/*.onnx
+models/*.download
+tools/innosetup-*.exe
+tools/InnoSetup/
+*.spec
+__pycache__/
+*.pyc
+*.log
